@@ -1,0 +1,6 @@
+{
+  "name": "RelayPulse CRM",
+  "description": "AI-powered WhatsApp Cloud API CRM, campaign automation, contact intelligence, and live inbox platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
